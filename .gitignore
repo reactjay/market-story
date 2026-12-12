@@ -6,3 +6,7 @@ dist
 .DS_Store
 .env*
 !.env.example
+promo/footage
+promo/frames
+promo/out
+promo/vo

@@ -2,7 +2,7 @@
 
 **Live app:** https://market-story.vercel.app
 **Repo:** https://github.com/reactjay/market-story
-**Demo video (≤ 3 min):** _add link after recording_
+**Demo video (≤ 3 min):** `promo/out/market-story-demo.mp4` (1:46, voice-over). Post it on X, then paste the post link here and in the form.
 **Tweet:** _add link after posting (tag @coingecko_api and @superteam)_
 **Team X handle:** @jayonnchain
 

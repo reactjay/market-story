@@ -1,0 +1,22 @@
+{
+  "lead": 0.6,
+  "tail": 4.8,
+  "cues": [
+    { "id": "hook", "scene": "hook", "gap": 0, "text": "Ninety-nine point nine percent of Solana tokens launched a week ago have already stopped trading." },
+    { "id": "h2a", "scene": "hook2", "gap": 0.9, "text": "That's not an analyst's guess." },
+    { "id": "h2b", "scene": "hook2", "gap": 0.3, "text": "It's not an A.I. model's guess either." },
+    { "id": "h2c", "scene": "hook2", "gap": 0.3, "text": "It was computed, from live CoinGecko data." },
+    { "id": "logo", "scene": "logo", "gap": 0.8, "text": "This is Market Story. It turns crypto market data into interactive stories." },
+    { "id": "home", "scene": "home", "gap": 0.7, "text": "Pick a question about Solana's markets. Each one is answered fresh, from live data, every time you ask." },
+    { "id": "press", "scene": "press", "gap": 0.7, "text": "Market Story pulls the numbers live. Two hundred and thirty-seven CoinGecko calls, for this one. Then it runs the analysis, and writes the report." },
+    { "id": "story1", "scene": "story", "gap": 0.7, "text": "A headline. Key figures. Interactive charts." },
+    { "id": "story2", "scene": "story", "gap": 0.4, "text": "Of three thousand three hundred launches, eighty-seven percent have already vanished from CoinGecko's index. About one in a thousand still trades at all." },
+    { "id": "method", "scene": "method", "gap": 0.8, "text": "Nothing here is invented. No language model writes these sentences. Rules turn computed numbers into words, and if the data can't support a sentence, it isn't written." },
+    { "id": "sources", "scene": "sources", "gap": 0.7, "text": "Every story shows its method, its limits, every API endpoint it called, and the full data table, as a C.S.V." },
+    { "id": "sixIntro", "scene": "six", "gap": 0.8, "text": "Six stories so far." },
+    { "id": "sixList", "scene": "six", "gap": 0.25, "text": "Launchpad survival. The meme cycle. Narrative rotation. Tokenized stocks against Wall Street. The last correction. And your own Solana wallet." },
+    { "id": "share", "scene": "share", "gap": 0.8, "text": "And every story can leave the page. As a share card, a live embed, or a motion video, rendered right in your browser, in seconds." },
+    { "id": "built", "scene": "built", "gap": 0.8, "text": "Built on CoinGecko's market and onchain data, for Solana." },
+    { "id": "outro", "scene": "outro", "gap": 0.9, "text": "Market Story. Every market has a story. We write it from the data." }
+  ]
+}
