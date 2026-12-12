@@ -40,7 +40,7 @@ function BlockView({ b }: { b: Block }) {
   }
 }
 
-export function StoryView({ story, topic, params, onParams, onShare, onTopic }: { story: Story; topic: Topic; params: Record<string, string>; onParams: (p: Record<string, string>) => void; onShare: () => void; onTopic: (id: string) => void }) {
+export function StoryView({ story, topic, params, onParams, onShare, onTopic }: { story: Story; topic: Topic; params: Record<string, string>; onParams: (p: Record<string, string>) => void; onShare: (mode: 'image' | 'video') => void; onTopic: (id: string) => void }) {
   const calls = story.sources.reduce((s, x) => s + x.calls, 0);
   const when = new Date(story.generatedAt);
   const csv = () => {
@@ -88,7 +88,8 @@ export function StoryView({ story, topic, params, onParams, onShare, onTopic }: 
             )}
           </div>
           <div className="tool-btns">
-            <button className="btn primary" onClick={onShare}>Share graphic</button>
+            <button className="btn primary" onClick={() => onShare('image')}>Share graphic</button>
+            <button className="btn" onClick={() => onShare('video')}><span className="rec" />Export video</button>
             <button className="btn ghost" onClick={csv}>CSV</button>
           </div>
         </div>

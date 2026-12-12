@@ -280,7 +280,7 @@ export const launches: Topic = {
           .sort((a, z) => z.liq - a.liq)
           .map((t) => ({ symbol: t.symbol, launchpad: padName(t.launchpad), created: t.created, status: STATUS.find((s) => s.key === t.status)!.label, liq: t.liq, vol: t.vol, fdv: t.fdv || null, graduated: t.graduated ? 'yes' : 'no', address: t.addr })),
       },
-      share: { value: pct(aliveShare), label: `of Solana launches from ${age} day${age > 1 ? 's' : ''} ago are still alive`, fig: 'fig2' },
+      share: { value: pct(goneShare), label: `of Solana tokens launched ${age} day${age > 1 ? 's' : ''} ago have already vanished from CoinGecko’s onchain index`, fig: 'fig1' },
     };
   },
 };

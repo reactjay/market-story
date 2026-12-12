@@ -26,6 +26,7 @@ Market Story is a **Story Generator**: you pick a topic, and it writes a data-jo
 - **Historical comparisons** against SOL, the tokenized S&P 500, or a token's own peak.
 - **Key observations**, each linked to the figure that supports it.
 - **Shareable graphics**: a 1200×675 PNG card (paper or ink theme), an X post, a link, and an iframe embed that stays live.
+- **Motion video export.** Any story can be exported as a 16.5-second animated MP4 in 16:9, 1:1 or 9:16 format, in paper or ink theme. It plays the headline and key figure, an animated chart, the observations and the source. It renders in the browser in a few seconds (WebCodecs H.264 into an MP4 container; browsers without WebCodecs record in real time instead), and every frame is drawn from the story's computed data.
 - **The data and the method.** Every story ends with its methodology, its limits, the list of CoinGecko endpoints it called (and how many times), and the full data table, sortable and downloadable as CSV.
 
 ### Nothing is invented
@@ -116,11 +117,13 @@ src/lib/stats.ts      quantiles, drawdowns, series alignment, glitch filter
 src/lib/nlg.ts        number-to-words rules (percentages, "one in N", lists, dates)
 src/lib/cg.ts         browser client: de-duplication, bounded concurrency, retries, source ledger
 src/components/       StoryView, SVG charts, data table + CSV, share card (html-to-image), logo
+src/video/reel.ts     motion version of a story: frame-deterministic canvas renderer (4 scenes, every chart type)
+src/video/export.ts   MP4 export: WebCodecs H.264 + mp4-muxer, MediaRecorder fallback
 api/cg.ts             CoinGecko proxy: endpoint allowlist, key injection, CDN caching
 api/holdings.ts       Solana RPC wallet reader
 ```
 
-**Stack:** Vite, React 19, TypeScript, d3-scale/d3-shape for chart maths, Motion for animation, html-to-image for share cards, and Vercel serverless functions.
+**Stack:** Vite, React 19, TypeScript, d3-scale/d3-shape for chart maths, Motion for animation, html-to-image for share cards, WebCodecs and mp4-muxer for video export, and Vercel serverless functions.
 
 **Design:** an editorial paper-and-ink system (Instrument Serif, Bricolage Grotesque, Fragment Mono, with signal orange `#e2471a`), a newspaper masthead, drop caps, numbered figures and a dark "ink" theme.
 

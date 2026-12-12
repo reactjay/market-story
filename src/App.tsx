@@ -33,7 +33,7 @@ const cache = new Map<string, Story>();
 export default function App() {
   const [route, setRoute] = useState<Route>(parse);
   const [run, setRun] = useState<Run | null>(null);
-  const [share, setShare] = useState(false);
+  const [share, setShare] = useState<false | 'image' | 'video'>(false);
   const [theme, setTheme] = useState<'light' | 'dark'>(() => (localStorage.getItem('ms-theme') as 'light' | 'dark') || 'light');
   const [source, setSource] = useState('');
   const runId = useRef(0);
@@ -127,13 +127,13 @@ export default function App() {
           )}
           {topic && run?.status === 'done' && run.story && (
             <motion.div key={'story' + run.key} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
-              <StoryView story={run.story} topic={topic} params={params} onParams={(p) => go(topic.id, p)} onShare={() => setShare(true)} onTopic={(id) => go(id)} />
+              <StoryView story={run.story} topic={topic} params={params} onParams={(p) => go(topic.id, p)} onShare={(m) => setShare(m)} onTopic={(id) => go(id)} />
             </motion.div>
           )}
         </AnimatePresence>
       </main>
       <Footer />
-      <AnimatePresence>{share && run?.story && <ShareModal story={run.story} link={link} theme={theme} onClose={() => setShare(false)} />}</AnimatePresence>
+      <AnimatePresence>{share && run?.story && <ShareModal story={run.story} link={link} theme={theme} initialMode={share} onClose={() => setShare(false)} />}</AnimatePresence>
     </MotionConfig>
   );
 }
